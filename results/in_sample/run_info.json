@@ -1,0 +1,14 @@
+{
+ "phase": "in_sample",
+ "start": "2018-03-01",
+ "end": "2024-01-01",
+ "rules_sha256": "913395a55097d9f059d9de94cbaf54d0386e707c3d381376b30ba82258a7f6ef",
+ "run_at": "2026-12-07T13:42:35+00:00",
+ "seconds": {
+  "XAUUSD": 29,
+  "SPX500": 27,
+  "BTCUSD": 34,
+  "AAPL": 14,
+  "EURUSD": 29
+ }
+}
